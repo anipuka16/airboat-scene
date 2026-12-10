@@ -1,0 +1,36 @@
+newmtl grass1
+Kd 0.3 0.55 0.22
+
+newmtl grass2
+Kd 0.36 0.6 0.26
+
+newmtl sand
+Kd 0.8 0.72 0.5
+
+newmtl water
+Kd 0.14 0.42 0.62
+
+newmtl wood
+Kd 0.5 0.33 0.18
+
+newmtl wood_dark
+Kd 0.35 0.22 0.12
+
+newmtl roof
+Kd 0.65 0.2 0.15
+
+newmtl wall
+Kd 0.85 0.8 0.68
+
+newmtl trunk
+Kd 0.38 0.25 0.14
+
+newmtl leaves1
+Kd 0.12 0.4 0.15
+
+newmtl leaves2
+Kd 0.18 0.48 0.18
+
+newmtl rock
+Kd 0.5 0.5 0.52
+
